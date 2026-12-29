@@ -23,7 +23,7 @@ tauri-plugin-updater = { version = "2.14.1", default-features = false, features 
 
 # The versions Tauri itself uses, to reach the menu bar item it creates.
 [target.'cfg(target_os = "macos")'.dependencies]
-muda = { version = "0.20.0", default-features = false }
+muda = { version = "0.21.2", default-features = false }
 objc2 = "0.6.5"
 objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSButton", "NSControl", "NSMenu", "NSResponder", "NSStatusBarButton", "NSStatusItem", "NSView"] }
-tray-icon = { version = "0.25.1", default-features = false }
+tray-icon = { version = "0.26.1", default-features = false }
